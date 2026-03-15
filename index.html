@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منصة القراءة الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <div class="header-section">
+            <img src="assets/logo.png" id="logo" alt="Logo">
+            <h2 class="teacher-name">المربية: شادية أموها</h2>
+        </div>
+
+        <div id="sentence-container" class="sentence-box">
+            جاري التحميل...
+        </div>
+
+        <div class="controls">
+            <button onclick="playVoice()" class="btn-audio">🔊 استمع للمربية</button>
+            <button onclick="startReading()" class="btn-mic">🎤 ابدأ القراءة</button>
+        </div>
+
+        <p id="feedback"></p>
+        <button onclick="nextSentence()" class="next-btn">الجملة التالية ⬅️</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

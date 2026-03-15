@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    /* خلفية الأطفال فقط - تأكدي أن الصورة اسمها kids.jpg */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), 
+                      url('assets/kids.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    border: 6px solid #FFC107; /* إطار أصفر منعش */
+}
+
+/* ضبط حجم الشعار ليظهر في الأعلى بشكل صحيح */
+#logo {
+    width: 120px; /* حجم صغير ومناسب في الأعلى */
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.teacher-name {
+    color: #E64A19;
+    margin: 0 0 20px 0;
+    font-size: 1.4rem;
+}
+
+.sentence-box {
+    background: #E3F2FD;
+    padding: 30px;
+    border-radius: 25px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1565C0;
+    margin-bottom: 20px;
+    border: 2px solid #BBDEFB;
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    font-family: 'Cairo', sans-serif;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-audio { background-color: #03A9F4; color: white; }
+.btn-mic { background-color: #FFC107; color: #333; }
+.next-btn { background-color: #4CAF50; color: white; margin-top: 15px; width: 100%; }
+
+button:hover { transform: scale(1.05); }
+
+#feedback { height: 25px; margin: 10px 0; font-weight: bold; }
+/* كود تأثير البالونات المتطايرة */
+.balloon {
+    position: fixed;
+    bottom: -100px; /* تبدأ من تحت الشاشة */
+    font-size: 3rem;
+    z-index: 9999;
+    animation: flyUp linear forwards;
+    pointer-events: none; /* لكي لا تعيق الضغط على الأزرار */
+}
+
+@keyframes flyUp {
+    0% { 
+        transform: translateY(0) rotate(0deg); 
+        opacity: 1; 
+    }
+    100% { 
+        transform: translateY(-120vh) rotate(360deg); 
+        opacity: 0; 
+    }
+}
+
+/* تنسيق رسالة التغذية الراجعة لتكون واضحة */
+#feedback {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 40px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
